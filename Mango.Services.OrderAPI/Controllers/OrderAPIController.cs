@@ -67,7 +67,7 @@ namespace Mango.Services.OrderAPI.Controllers
         }
 
         [Authorize]
-        [HttpGet("GetOrders")]
+        [HttpGet("GetOrders/{userId?}")]
         public async Task<ResponseDto?> GetOrders(string? userId = "")
         {
             try
